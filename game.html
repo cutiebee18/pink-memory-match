@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pink Memory Match</title>
+    <link rel="stylesheet" href="game.css" />
+  </head>
+  <body>
+    <div class="decorations">
+      <span>♡</span>
+      <span>✿</span>
+      <span>♡</span>
+      <span>✧</span>
+      <span>♡</span>
+    </div>
+    <main class="game-container">
+      <!-- Game Header -->
+      <header class="game-header">
+        <p class="welcome-tag">✿ WELCOME TO YOUR HAPPY PLACE ✿</p>
+        <p class="subtitle">A LITTLE GAME OF FUN</p>
+        <h1>Memory Match <span>♡</span></h1>
+        <p class="description">Find all the matching pairs!</p>
+      </header>
+
+      <!-- Game Information -->
+      <section class="game-info">
+        <div class="info-box">
+          <p>Moves</p>
+          <h2>00</h2>
+        </div>
+        <div class="game-instructions">
+          <span>♡</span>
+          <p>
+            Tap a card to reveal its hidden symbol. Find two matching cards!
+          </p>
+          <span>♡</span>
+        </div>
+        <div class="info-box">
+          <p>Pairs Found</p>
+          <h2>00 / 08</h2>
+        </div>
+      </section>
+
+      <!-- Memory Cards -->
+      <section class="game-board">
+        <div class="card">
+          <input type="checkbox" id="card1" />
+          <label for="card1" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🍓</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card2" />
+          <label for="card2" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🌸</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card3" />
+          <label for="card3" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🧁</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card4" />
+          <label for="card4" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">💗</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card5" />
+          <label for="card5" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🐰</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card6" />
+          <label for="card6" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🍒</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card7" />
+          <label for="card7" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🎀</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card8" />
+          <label for="card8" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🦋</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card9" />
+          <label for="card9" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🌸</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card10" />
+          <label for="card10" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🍒</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card11" />
+          <label for="card11" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🍓</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card12" />
+          <label for="card12" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🦋</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card13" />
+          <label for="card13" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🎀</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card14" />
+          <label for="card14" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">💗</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card15" />
+          <label for="card15" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🐰</span>
+          </label>
+        </div>
+
+        <div class="card">
+          <input type="checkbox" id="card16" />
+          <label for="card16" class="card-inner">
+            <span class="card-front">?</span>
+            <span class="card-back">🧁</span>
+          </label>
+        </div>
+      </section>
+      <div class="celebration">
+        <input type="checkbox" id="celebrate" />
+
+        <label for="celebrate" class="celebrate-btn"> ✨ Celebrate </label>
+
+        <div class="celebration-message">
+          <div class="celebration-content">
+            <span>🎉</span>
+            <h2>You Did It!</h2>
+            <p>You're a Memory Match Superstar!</p>
+            <span>💗 🌸 🎀</span>
+          </div>
+        </div>
+      </div>
+      <!-- Restart Button -->
+      <a href="game.html" class="restart-btn"> ↻ Start Again </a>
+
+      <footer>Made with ♡ and a little magic by Blynx Dev Studio.</footer>
+    </main>
+  </body>
+</html>
